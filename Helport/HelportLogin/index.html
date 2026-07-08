@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Helport Login — Powered by playSMS &amp; OpenVox. Secure access to your Helport dashboard.">
+    <title>Helport — Login</title>
+
+    <!-- Design (separated CSS) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="login-bg">
+        <div class="bg-particles" id="bgParticles"></div>
+    </div>
+
+    <!-- Login Container -->
+    <main class="login-container">
+
+        <!-- Branding -->
+        <div class="login-branding">
+            <h1 class="logo-text">
+                H<span class="accent">E</span>LP<span class="accent">O</span>R<span class="accent">T</span>
+            </h1>
+            <div class="powered-by">
+                <span>POWERED BY</span>
+                <div class="powered-by-logos">
+                    <!-- playSMS logo (inline SVG) -->
+                    <svg class="partner-logo-svg" viewBox="0 0 160 32" xmlns="http://www.w3.org/2000/svg" aria-label="playSMS">
+                        <!-- Chat bubble icon -->
+                        <g transform="translate(0, 4)">
+                            <path d="M4 6C4 3.8 5.8 2 8 2h10c2.2 0 4 1.8 4 4v8c0 2.2-1.8 4-4 4h-2l-3 4-3-4H8c-2.2 0-4-1.8-4-4V6z" fill="#3b82f6" opacity="0.9"/>
+                            <circle cx="10" cy="10" r="1.2" fill="white"/>
+                            <circle cx="14" cy="10" r="1.2" fill="white"/>
+                            <circle cx="18" cy="10" r="1.2" fill="white"/>
+                        </g>
+                        <!-- "playSMS" text -->
+                        <text x="30" y="21" font-family="'Inter', sans-serif" font-size="15" font-weight="600" fill="#3b82f6" letter-spacing="0.5">play</text>
+                        <text x="72" y="21" font-family="'Inter', sans-serif" font-size="15" font-weight="700" fill="#60a5fa" letter-spacing="0.5">SMS</text>
+                    </svg>
+
+                    <!-- OpenVox logo (inline SVG) -->
+                    <svg class="partner-logo-svg openvox-logo" viewBox="0 0 200 36" xmlns="http://www.w3.org/2000/svg" aria-label="OpenVox">
+                        <!-- Circular icon -->
+                        <g transform="translate(2, 2)">
+                            <circle cx="14" cy="14" r="13" fill="none" stroke="#00bfa5" stroke-width="2"/>
+                            <path d="M8 14 Q14 6 20 14 Q14 22 8 14Z" fill="#00bfa5" opacity="0.8"/>
+                            <circle cx="14" cy="14" r="3" fill="none" stroke="white" stroke-width="1.2"/>
+                        </g>
+                        <!-- "OpenVox" text -->
+                        <text x="34" y="17" font-family="'Inter', sans-serif" font-size="14" font-weight="700" letter-spacing="0.5">
+                            <tspan fill="#00e5c8">Open</tspan><tspan fill="#00bfa5">Vox</tspan>
+                        </text>
+                        <!-- Tagline -->
+                        <text x="34" y="30" font-family="'Inter', sans-serif" font-size="7" fill="rgba(0,229,200,0.6)" letter-spacing="0.8" font-style="italic">Connect to Future Now</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Form -->
+        <form class="login-form" id="loginForm" novalidate>
+
+            <!-- Username / Email -->
+            <div class="input-group">
+                <input
+                    type="text"
+                    id="usernameInput"
+                    name="username"
+                    placeholder="Username or e-mail"
+                    autocomplete="username"
+                    required
+                >
+            </div>
+
+            <!-- Password -->
+            <div class="input-group">
+                <input
+                    type="password"
+                    id="passwordInput"
+                    name="password"
+                    placeholder="Password"
+                    autocomplete="current-password"
+                    required
+                >
+                <button
+                    type="button"
+                    class="password-toggle"
+                    id="passwordToggle"
+                    aria-label="Show password"
+                >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                        <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Forgot Password -->
+            <div class="forgot-password-row">
+                <a href="#" class="forgot-password-link" id="forgotPasswordLink">Forgot password?</a>
+            </div>
+
+            <!-- Error Message -->
+            <div class="error-message" id="errorMessage" role="alert" aria-live="polite"></div>
+
+            <!-- Login Button -->
+            <button type="submit" class="login-btn" id="loginBtn">
+                <span class="btn-text">LOGIN</span>
+                <span class="spinner"></span>
+            </button>
+        </form>
+    </main>
+
+    <!-- Functionality (separated JS) -->
+    <script src="script.js?v=1.0.1"></script>
+</body>
+</html>

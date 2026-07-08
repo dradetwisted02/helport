@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Helport Features — Configure automatic keyword-based SMS auto-responses.">
+    <title>Helport — Manage Auto Reply</title>
+
+    <!-- Design (separated CSS) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="autoreply-bg">
+        <div class="bg-particles" id="bgParticles"></div>
+    </div>
+
+    <!-- Application Container -->
+    <div class="app-container">
+
+        <!-- Top Header -->
+        <header>
+            <!-- Middle Navigation Icons (Features Context) -->
+            <div class="header-nav">
+                <!-- My Accounts -->
+                <a href="../HelportMyAccount/index.html" class="header-nav-item" title="My Accounts">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="16" r="9"/>
+                        <path d="M6 42c0-10 8-16 18-16s18 6 18 16" stroke-linecap="round"/>
+                    </svg>
+                    <span>My Accounts</span>
+                </a>
+                <!-- Settings -->
+                <a href="../HelportSetting/index.html" class="header-nav-item" title="Settings">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="24" r="8"/>
+                        <path d="M24 4v6M24 38v6M4 24h6M38 24h6M9.86 9.86l4.24 4.24M33.9 33.9l4.24 4.24M9.86 38.14l4.24-4.24M33.9 14.1l4.24-4.24" stroke-linecap="round"/>
+                        <path d="M30 18l6-6c1.5-1.5 4-1 4 1v3l-3 3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Settings</span>
+                </a>
+                <!-- Reports -->
+                <a href="../HelportReports/index.html" class="header-nav-item" title="Reports">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="6" y="28" width="8" height="14" rx="1"/>
+                        <rect x="20" y="18" width="8" height="24" rx="1"/>
+                        <rect x="34" y="8" width="8" height="34" rx="1"/>
+                        <path d="M8 22L22 12l8 6 12-10" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                        <path d="M36 8l6 0 0 6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                    </svg>
+                    <span>Reports</span>
+                </a>
+            </div>
+
+            <!-- Logo (Right Align) -->
+            <a href="../HelportHomepage/index.html" class="logo-container">
+                <h1 class="logo-text">
+                    H<span class="accent">E</span>LP<span class="accent">O</span>R<span class="accent">T</span>
+                </h1>
+            </a>
+        </header>
+
+        <!-- Subheader: Page Title & User Meta Info -->
+        <div class="subheader">
+            <!-- Left Info (Title Features Icon) -->
+            <div class="profile-title">
+                <div class="profile-avatar-large">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="6" y="6" width="16" height="16" rx="3"/>
+                        <rect x="26" y="6" width="16" height="16" rx="3"/>
+                        <rect x="6" y="26" width="16" height="16" rx="3"/>
+                        <rect x="26" y="26" width="16" height="16" rx="3"/>
+                        <line x1="34" y1="30" x2="34" y2="38" stroke-linecap="round" stroke-width="2"/>
+                        <line x1="30" y1="34" x2="38" y2="34" stroke-linecap="round" stroke-width="2"/>
+                    </svg>
+                </div>
+                <h1>Features</h1>
+            </div>
+
+            <!-- Right Info (User Details) -->
+            <div class="user-meta">
+                <div class="meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                    <span id="userMetaName">yourusername</span>
+                </div>
+                <div class="meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="16" rx="2" ry="2"/>
+                        <line x1="7" y1="8" x2="17" y2="8"/>
+                        <line x1="7" y1="12" x2="17" y2="12"/>
+                        <line x1="7" y1="16" x2="13" y2="16"/>
+                    </svg>
+                    <span id="userMetaPhone">00000000000</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Body Workspace -->
+        <div class="workspace">
+
+            <!-- Sidebar Navigation Links -->
+            <aside class="sidebar">
+                <a href="index.html" class="sidebar-link outline active">Manage Auto Reply</a>
+                <a href="../HelportManageBoard/index.html" class="sidebar-link outline">Manage Board</a>
+                <a href="../HelportManageCustom/index.html" class="sidebar-link outline">Manage Custom</a>
+                <a href="../HelportManagePoll/index.html" class="sidebar-link outline">Manage Poll</a>
+                <a href="../HelportManageQuiz/index.html" class="sidebar-link outline">Manage Quiz</a>
+                <a href="../HelportManageSubscriber/index.html" class="sidebar-link outline">Manage Subscriber</a>
+                <a href="../HelportManageSync/index.html" class="sidebar-link outline">Manage Sync</a>
+            </aside>
+
+            <!-- Dynamic Content Area -->
+            <section class="content-panel">
+
+                <div class="ctrl-bar">
+                    <!-- Search Input (Pill styled green border matching screenshot) -->
+                    <div class="search-wrapper">
+                        <input type="text" id="searchInput" class="search-input" placeholder="SEARCH">
+                    </div>
+
+                    <!-- Add Rule Button -->
+                    <button class="btn-primary" onclick="addRule()">Add Rule</button>
+                </div>
+
+                <!-- Auto-Reply Rules Table -->
+                <div class="table-wrapper">
+                    <table class="rules-table">
+                        <thead>
+                            <tr>
+                                <th>Trigger Keyword</th>
+                                <th>Match Criteria</th>
+                                <th>Automated SMS Reply Content</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <!-- Data injected by script.js -->
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </div>
+
+    </div>
+
+    <!-- Functionality (separated JS) -->
+    <script src="script.js"></script>
+</body>
+</html>

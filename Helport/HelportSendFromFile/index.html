@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Helport Send From File — Upload list files, map columns, personalize messaging templates, broadcast bulk campaigns.">
+    <title>Helport — Send From File</title>
+
+    <!-- Design (separated CSS) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="send-bg">
+        <div class="bg-particles" id="bgParticles"></div>
+    </div>
+
+    <!-- Application Container -->
+    <div class="app-container">
+
+        <!-- Top Header -->
+        <header>
+            <!-- Middle Navigation Icons -->
+            <div class="header-nav">
+                <!-- Setting -->
+                <a href="../HelportSetting/index.html" class="header-nav-item" title="Setting">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="24" r="8"/>
+                        <path d="M24 4v6M24 38v6M4 24h6M38 24h6M9.86 9.86l4.24 4.24M33.9 33.9l4.24 4.24M9.86 38.14l4.24-4.24M33.9 14.1l4.24-4.24" stroke-linecap="round"/>
+                        <path d="M30 18l6-6c1.5-1.5 4-1 4 1v3l-3 3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Setting</span>
+                </a>
+                <!-- Reports -->
+                <a href="../HelportReports/index.html" class="header-nav-item" title="Reports">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="6" y="28" width="8" height="14" rx="1"/>
+                        <rect x="20" y="18" width="8" height="24" rx="1"/>
+                        <rect x="34" y="8" width="8" height="34" rx="1"/>
+                        <path d="M8 22L22 12l8 6 12-10" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                        <path d="M36 8l6 0 0 6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                    </svg>
+                    <span>Reports</span>
+                </a>
+                <!-- Features -->
+                <a href="../HelportHomepage/index.html" class="header-nav-item" title="Features">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="6" y="6" width="16" height="16" rx="3"/>
+                        <rect x="26" y="6" width="16" height="16" rx="3"/>
+                        <rect x="6" y="26" width="16" height="16" rx="3"/>
+                        <rect x="26" y="26" width="16" height="16" rx="3"/>
+                        <line x1="34" y1="30" x2="34" y2="38" stroke-linecap="round" stroke-width="2"/>
+                        <line x1="30" y1="34" x2="38" y2="34" stroke-linecap="round" stroke-width="2"/>
+                    </svg>
+                    <span>Features</span>
+                </a>
+            </div>
+
+            <!-- Logo (Right Align) -->
+            <a href="../HelportHomepage/index.html" class="logo-container">
+                <h1 class="logo-text">
+                    H<span class="accent">E</span>LP<span class="accent">O</span>R<span class="accent">T</span>
+                </h1>
+            </a>
+        </header>
+
+        <!-- Subheader: Page Title & User Meta Info -->
+        <div class="subheader">
+            <!-- Left Info (Title) -->
+            <div class="profile-title">
+                <div class="profile-avatar-large">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="8" r="5" fill="var(--primary-teal)" fill-opacity="0.2"/>
+                        <path d="M3 21c0-5 4-9 9-9s9 4 9 9"/>
+                    </svg>
+                </div>
+                <h1>My Account</h1>
+            </div>
+
+            <!-- Right Info (User Details) -->
+            <div class="user-meta">
+                <div class="meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                    <span id="userMetaName">yourusername</span>
+                </div>
+                <div class="meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="16" rx="2" ry="2"/>
+                        <line x1="7" y1="8" x2="17" y2="8"/>
+                        <line x1="7" y1="12" x2="17" y2="12"/>
+                        <line x1="7" y1="16" x2="13" y2="16"/>
+                    </svg>
+                    <span id="userMetaPhone">00000000000</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Body Workspace -->
+        <div class="workspace">
+
+            <!-- Sidebar Navigation Links -->
+            <aside class="sidebar">
+                <a href="../HelportMyAccount/index.html" class="sidebar-link primary">Compose Message</a>
+                <a href="../HelportInbox/index.html" class="sidebar-link outline">Inbox</a>
+                <a href="../HelportSchedule/index.html" class="sidebar-link outline">Schedule Message</a>
+                <a href="index.html" class="sidebar-link outline active">Send From File</a>
+                <a href="../HelportPhonebook/index.html" class="sidebar-link outline">Phonebook</a>
+                <a href="../HelportMessageTemplate/index.html" class="sidebar-link outline">Message Template</a>
+                <a href="../HelportEmailToSms/index.html" class="sidebar-link outline">My Email to SMS</a>
+                
+                <div class="sidebar-divider"></div>
+                
+                <a href="../HelportPreferences/index.html" class="sidebar-link secondary">Preferences</a>
+                <a href="../HelportUserConfiguration/index.html" class="sidebar-link secondary">User Configuration</a>
+            </aside>
+
+            <!-- Dynamic Content Area -->
+            <section class="content-panel">
+                <h2 class="panel-title">Send SMS From File</h2>
+                
+                <form id="sendForm">
+                    <div class="grid-split">
+                        
+                        <!-- Left Side: Upload Zone & Mapping -->
+                        <div>
+                            <div class="form-group">
+                                <label>Upload Contact List File</label>
+                                <div class="upload-box" id="dropzone">
+                                    <div id="fileDetail" style="display: flex; flex-direction: column; align-items: center;">
+                                        <svg viewBox="0 0 24 24" stroke="currentColor">
+                                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                            <polyline points="17 8 12 3 7 8"/>
+                                            <line x1="12" y1="3" x2="12" y2="15"/>
+                                        </svg>
+                                        <p>Drag &amp; drop your list file here, or <span class="highlight">Browse</span></p>
+                                        <p class="subtext">Supports .csv, .xls, .xlsx files</p>
+                                    </div>
+                                    <input type="file" id="fileInput" style="display: none;" accept=".csv,.xls,.xlsx">
+                                </div>
+                            </div>
+                            
+                            <!-- Dynamic Columns Mapping -->
+                            <div class="mapping-card" id="mappingCard">
+                                <div class="mapping-title">Map Spreadsheet Columns</div>
+                                <div class="mapping-row">
+                                    <span>Mobile Number:</span>
+                                    <select class="mapping-select">
+                                        <option value="phone">Column A (Phone)</option>
+                                        <option value="name">Column B (Name)</option>
+                                    </select>
+                                </div>
+                                <div class="mapping-row">
+                                    <span>Recipient Name:</span>
+                                    <select class="mapping-select">
+                                        <option value="name">Column B (Name)</option>
+                                        <option value="company">Column C (Company)</option>
+                                        <option value="code">Column D (Promo Code)</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Side: Compose Bulk & Merge Tokens -->
+                        <div>
+                            <div class="form-group">
+                                <label for="bulkSenderId">Sender ID / Masking</label>
+                                <input type="text" id="bulkSenderId" class="form-control" value="Helport" placeholder="Helport">
+                            </div>
+                            
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label for="broadcastMessage">Compose Broadcast SMS</label>
+                                <textarea id="broadcastMessage" class="form-control" placeholder="Compose personalized bulk SMS. Click merge tags below to insert dynamic fields..." required></textarea>
+                                
+                                <div style="display: flex; justify-content: space-between; margin-top: 8px; font-size: 0.8rem; color: var(--text-secondary);">
+                                    <span id="charCount">Characters: 0</span>
+                                    <span id="smsParts">SMS Parts: 0</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Merge Tokens Bar -->
+                            <div class="form-group" style="margin-top: 15px;">
+                                <label style="margin-bottom: 5px;">Personalization Tags</label>
+                                <div class="token-tags">
+                                    <button type="button" class="token-tag" data-token="[Name]">Recipient [Name]</button>
+                                    <button type="button" class="token-tag" data-token="[Company]">Company [Company]</button>
+                                    <button type="button" class="token-tag" data-token="[PromoCode]">Promo [PromoCode]</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="btn-submit" style="width: 100%; margin-bottom: 30px;">Broadcast File Queue</button>
+                </form>
+
+                <!-- Processed logs history table -->
+                <div class="logs-section">
+                    <h3 class="logs-title">Recent Uploaded Broadcasts</h3>
+                    <div class="table-wrapper">
+                        <table class="logs-table">
+                            <thead>
+                                <tr>
+                                    <th>File Name</th>
+                                    <th>Total Contacts</th>
+                                    <th>Broadcast Time</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tableBody">
+                                <!-- Logs dynamically rendered by script.js -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </section>
+
+        </div>
+
+    </div>
+
+    <!-- Functionality (separated JS) -->
+    <script src="script.js"></script>
+</body>
+</html>

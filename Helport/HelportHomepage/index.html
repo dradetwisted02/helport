@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Helport Dashboard — Manage your account, settings, reports, and features.">
+    <title>Helport — Dashboard</title>
+
+    <!-- Design (separated CSS) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="homepage-bg">
+        <div class="bg-particles" id="bgParticles"></div>
+    </div>
+
+    <!-- Homepage Container -->
+    <main class="homepage-container">
+
+        <!-- Branding -->
+        <div class="homepage-branding">
+            <h1 class="logo-text">
+                H<span class="accent">E</span>LP<span class="accent">O</span>R<span class="accent">T</span>
+            </h1>
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav class="nav-menu" id="navMenu">
+
+            <!-- My Account -->
+            <a href="../HelportMyAccount/index.html" class="nav-card" id="navMyAccount" tabindex="0">
+                <div class="nav-icon">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="16" r="9"/>
+                        <path d="M6 42c0-10 8-16 18-16s18 6 18 16" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <span class="nav-label">My Account</span>
+            </a>
+
+            <!-- Setting -->
+            <a href="../HelportSetting/index.html" class="nav-card" id="navSetting" tabindex="0">
+                <div class="nav-icon">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Gear -->
+                        <circle cx="24" cy="24" r="8"/>
+                        <path d="M24 4v6M24 38v6M4 24h6M38 24h6M9.86 9.86l4.24 4.24M33.9 33.9l4.24 4.24M9.86 38.14l4.24-4.24M33.9 14.1l4.24-4.24" stroke-linecap="round"/>
+                        <!-- Small wrench accent -->
+                        <path d="M30 18l6-6c1.5-1.5 4-1 4 1v3l-3 3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span class="nav-label">Setting</span>
+            </a>
+
+            <!-- Reports -->
+            <a href="../HelportReports/index.html" class="nav-card" id="navReports" tabindex="0">
+                <div class="nav-icon">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Bar chart -->
+                        <rect x="6" y="28" width="8" height="14" rx="1"/>
+                        <rect x="20" y="18" width="8" height="24" rx="1"/>
+                        <rect x="34" y="8" width="8" height="34" rx="1"/>
+                        <!-- Trend arrow -->
+                        <path d="M8 22L22 12l8 6 12-10" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                        <path d="M36 8l6 0 0 6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                    </svg>
+                </div>
+                <span class="nav-label">Reports</span>
+            </a>
+
+            <!-- Features -->
+            <a href="../HelportManageAutoReply/index.html" class="nav-card" id="navFeatures" tabindex="0">
+                <div class="nav-icon">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Grid / puzzle blocks -->
+                        <rect x="6" y="6" width="16" height="16" rx="3"/>
+                        <rect x="26" y="6" width="16" height="16" rx="3"/>
+                        <rect x="6" y="26" width="16" height="16" rx="3"/>
+                        <!-- Plus / add block -->
+                        <rect x="26" y="26" width="16" height="16" rx="3"/>
+                        <line x1="34" y1="30" x2="34" y2="38" stroke-linecap="round" stroke-width="2"/>
+                        <line x1="30" y1="34" x2="38" y2="34" stroke-linecap="round" stroke-width="2"/>
+                    </svg>
+                </div>
+                <span class="nav-label">Features</span>
+            </a>
+        </nav>
+
+    </main>
+
+    <!-- Functionality (separated JS) -->
+    <script src="script.js"></script>
+</body>
+</html>

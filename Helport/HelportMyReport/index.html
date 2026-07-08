@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Helport Reports — Export custom SMS analytics spreadsheets, configure email delivery recurrences.">
+    <title>Helport — My Report</title>
+
+    <!-- Design (separated CSS) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="report-bg">
+        <div class="bg-particles" id="bgParticles"></div>
+    </div>
+
+    <!-- Application Container -->
+    <div class="app-container">
+
+        <!-- Top Header -->
+        <header>
+            <!-- Middle Navigation Icons (Reports Context) -->
+            <div class="header-nav">
+                <!-- My Accounts -->
+                <a href="../HelportMyAccount/index.html" class="header-nav-item" title="My Accounts">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="16" r="9"/>
+                        <path d="M6 42c0-10 8-16 18-16s18 6 18 16" stroke-linecap="round"/>
+                    </svg>
+                    <span>My Accounts</span>
+                </a>
+                <!-- Settings -->
+                <a href="../HelportSetting/index.html" class="header-nav-item" title="Settings">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="24" r="8"/>
+                        <path d="M24 4v6M24 38v6M4 24h6M38 24h6M9.86 9.86l4.24 4.24M33.9 33.9l4.24 4.24M9.86 38.14l4.24-4.24M33.9 14.1l4.24-4.24" stroke-linecap="round"/>
+                        <path d="M30 18l6-6c1.5-1.5 4-1 4 1v3l-3 3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Settings</span>
+                </a>
+                <!-- Features -->
+                <a href="../HelportHomepage/index.html" class="header-nav-item" title="Features">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="6" y="6" width="16" height="16" rx="3"/>
+                        <rect x="26" y="6" width="16" height="16" rx="3"/>
+                        <rect x="6" y="26" width="16" height="16" rx="3"/>
+                        <rect x="26" y="26" width="16" height="16" rx="3"/>
+                        <line x1="34" y1="30" x2="34" y2="38" stroke-linecap="round" stroke-width="2"/>
+                        <line x1="30" y1="34" x2="38" y2="34" stroke-linecap="round" stroke-width="2"/>
+                    </svg>
+                    <span>Features</span>
+                </a>
+            </div>
+
+            <!-- Logo (Right Align) -->
+            <a href="../HelportHomepage/index.html" class="logo-container">
+                <h1 class="logo-text">
+                    H<span class="accent">E</span>LP<span class="accent">O</span>R<span class="accent">T</span>
+                </h1>
+            </a>
+        </header>
+
+        <!-- Subheader: Page Title & User Meta Info -->
+        <div class="subheader">
+            <!-- Left Info (Title Reports Icon) -->
+            <div class="profile-title">
+                <div class="profile-avatar-large">
+                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="6" y="28" width="8" height="14" rx="1"/>
+                        <rect x="20" y="18" width="8" height="24" rx="1"/>
+                        <rect x="34" y="8" width="8" height="34" rx="1"/>
+                        <path d="M8 22L22 12l8 6 12-10" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                        <path d="M36 8l6 0 0 6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                    </svg>
+                </div>
+                <h1>Reports</h1>
+            </div>
+
+            <!-- Right Info (User Details) -->
+            <div class="user-meta">
+                <div class="meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                    <span id="userMetaName">yourusername</span>
+                </div>
+                <div class="meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="16" rx="2" ry="2"/>
+                        <line x1="7" y1="8" x2="17" y2="8"/>
+                        <line x1="7" y1="12" x2="17" y2="12"/>
+                        <line x1="7" y1="16" x2="13" y2="16"/>
+                    </svg>
+                    <span id="userMetaPhone">00000000000</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Body Workspace -->
+        <div class="workspace">
+
+            <!-- Sidebar Navigation Links -->
+            <aside class="sidebar">
+                <a href="../HelportReports/index.html" class="sidebar-link outline">My Feature Message</a>
+                <a href="../HelportMySentMessages/index.html" class="sidebar-link outline">My Sent Messages</a>
+                <a href="../HelportMyCreditTransactions/index.html" class="sidebar-link outline">My Credit Transactions</a>
+                <a href="index.html" class="sidebar-link outline active">My Report</a>
+                <a href="../HelportViewSmsQueue/index.html" class="sidebar-link outline">View SMS Queue</a>
+            </aside>
+
+            <!-- Dynamic Content Area -->
+            <section class="content-panel">
+                <h2 class="panel-title">My Report</h2>
+
+                <div class="grid-split">
+                    
+                    <!-- Left Side: Report Scheduler Form -->
+                    <form id="reportSchedulerForm">
+                        <div class="section-title">Schedule New Report Export</div>
+                        <div class="form-group">
+                            <label for="reportName">Report Name</label>
+                            <input type="text" id="reportName" class="form-control" required placeholder="e.g. Weekly Marketing Campaign ROI">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Include Analytics Metrics</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="incSent" checked>
+                                    <span>Total SMS Broadcast Count</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="incSuccess" checked>
+                                    <span>Delivery Success &amp; Failure Rates</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="incCost" checked>
+                                    <span>SMPP Gateway Billing Cost details</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reportFreq">Report Schedule Frequency</label>
+                            <select id="reportFreq" class="form-control" style="background: var(--darker-bg); color: #fff; cursor: pointer;">
+                                <option value="Weekly">Every Monday (Weekly)</option>
+                                <option value="Daily">Every Midnight (Daily)</option>
+                                <option value="Monthly">1st of Month (Monthly)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reportEmail">Send Report to Email</label>
+                            <input type="email" id="reportEmail" class="form-control" required placeholder="e.g. user@domain.com">
+                        </div>
+
+                        <button type="submit" class="btn-submit" style="width: 100%;">Create Report Schedule</button>
+                    </form>
+
+                    <!-- Right Side: Info card alerts description -->
+                    <div class="info-card">
+                        <h4 class="section-title">Automated Email Reports</h4>
+                        <p class="info-desc">Create custom triggers to automatically calculate and compile campaign delivery logs. Our reports generator supports format configurations for Excel spreadsheets, CSV data logs, and formatted PDF pages.</p>
+                        <p class="info-desc">Weekly and monthly summaries arrive on schedule directly inside your whitelisted inbox. Ensure destination address domain configurations accept email attachments.</p>
+                    </div>
+
+                </div>
+                
+                <div class="ctrl-bar">
+                    <!-- Search Input (Pill styled green border matching screenshot) -->
+                    <div class="search-wrapper">
+                        <input type="text" id="searchInput" class="search-input" placeholder="SEARCH">
+                    </div>
+                </div>
+
+                <!-- Generated reports table list -->
+                <div class="table-wrapper">
+                    <table class="reports-table">
+                        <thead>
+                            <tr>
+                                <th>Date Generated</th>
+                                <th>Report Name</th>
+                                <th>Billing Campaign Range</th>
+                                <th>File Format</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <!-- Data injected by script.js -->
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </div>
+
+    </div>
+
+    <!-- Functionality (separated JS) -->
+    <script src="script.js"></script>
+</body>
+</html>
